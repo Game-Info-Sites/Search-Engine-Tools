@@ -6,9 +6,7 @@ using Umbraco.Cms.Core.Notifications;
 
 namespace SearchEngineTools.Handlers
 {
-    public class ContentPublishingHandler(
-        ILogger<ContentPublishingHandler> logger
-    ) : INotificationHandler<ContentPublishingNotification>
+    public class ContentPublishingHandler(ILogger<ContentPublishingHandler> logger) : INotificationHandler<ContentPublishingNotification>
     {
         public void Handle(ContentPublishingNotification notification)
         {
