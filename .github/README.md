@@ -55,6 +55,16 @@ To display the SEO Property (change `seoSettings` to your propertie's alias):
 @if(seoData.NoIndexOption) {<meta name="robots" content="noindex" />}
 ```
 
+The SEO Settings property has the Meta Title and Meta Description indexed as separate Examine fields, named after the property alias:
+
+| Field | Contains |
+|---|---|
+| `{alias}Title` (e.g. `seoSettingsTitle`) | Meta Title (without the configured title suffix) |
+| `{alias}Description` (e.g. `seoSettingsDescription`) | Meta Description |
+
+- Culture-variant properties get Umbraco's culture suffix, e.g. `seoSettingsTitle_en-us`.
+- Empty values are not indexed.
+
 **Content Dates:**
 <br />A data type that adds two read-only date properties “Published On” and “Last Significant Update” that are automatically updated.
 
@@ -71,7 +81,6 @@ To display the content dates (change `contentDates` to yoru propertie's alias):
 <p>Published On: @publishDates.PublishedOn.ToString("MMMM d, yyyy")</p>
 <p>Last Updated: @publishedDates.LastSignificantUpdate.ToString("MMM d, yyyy")</p>
 ```
-
 
 **IndexNow:**
 <br />The IndexNow function submits content nodes that are published, unpublished, moved, or deleted to IndexNow for distribution to any search engines that support it. The plugin automatically generates and serves the verification key. The IndexNow function is disabled by default, to turn it on you must enable it in your appsettings.json file.

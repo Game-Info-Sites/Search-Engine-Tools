@@ -7,9 +7,6 @@ namespace SearchEngineTools.Composers
 {
     public class NotificationComposer : IComposer
     {
-        public void Compose(IUmbracoBuilder builder)
-        {
-            builder.AddNotificationHandler<ContentPublishingNotification, ContentPublishingHandler>();
-        }
+        public void Compose(IUmbracoBuilder builder) => builder.AddNotificationHandler<ContentPublishingNotification, ContentPublishingHandler>();
     }
 }

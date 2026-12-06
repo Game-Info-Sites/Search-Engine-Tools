@@ -1,6 +1,6 @@
 {
   "$schema": "https://marketplace.umbraco.com/umbraco-marketplace-schema.json",
-  "AlternateCategory": "Developer Tools",
+  "AlternateCategory": "Search",
   "AuthorDetails":
   {
     "Name": "Game Info Sites",
@@ -17,8 +17,10 @@
   "PackageType": "Package",
   "Tags":
   [
-    "SEO",
-    "Search Engine"
+    "seo",
+    "search engine",
+    "indexnow",
+    "serp"
   ],
   "Title": "Search Engine Tools",
   "VersionDependencyMode": "Default"

@@ -11,7 +11,7 @@
     <PackageId>Umbraco.Community.SearchEngineTools</PackageId>
     <Title>Search Engine Tools</Title>
     <Description>A collection of properties and tools to enhance Search Engine Optimization and general Search Engine tasks. Developers can pick and choose which tools and properties they want to use.</Description>
-    <PackageTags>umbraco; seo; search-engine;</PackageTags>
+    <PackageTags>umbraco; seo; search-engine; indexnow, serp</PackageTags>
     <Authors>Game Info Sites</Authors>
     <Copyright>$([System.DateTime]::UtcNow.ToString(`yyyy`)) © Game Info Sites</Copyright>
     <PackageProjectUrl>https://github.com/Game-Info-Sites/Search-Engine-Tools</PackageProjectUrl>
@@ -20,13 +20,12 @@
     <RepositoryType>git</RepositoryType>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageIcon>icon.png</PackageIcon>
-    <PackageReleaseNotes>Beta release of core components.</PackageReleaseNotes>
+    <PackageReleaseNotes>Beta release of core SERP and IndexNow functions.</PackageReleaseNotes>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
     <EmbedUntrackedSources>true</EmbedUntrackedSources>
     <IncludeSymbols>true</IncludeSymbols>
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
-    <NuGetAudit>False</NuGetAudit>
   </PropertyGroup>
 
 <ItemGroup>
