@@ -31,7 +31,7 @@ namespace SearchEngineTools.PropertyEditors
             return
             [
                 new IndexValue { Culture = culture, FieldName = TitleFieldName(property.Alias), Values = [value.Title?.Trim()] },
-                new IndexValue { Culture = culture, FieldName = DescriptionFieldName(property.Alias), Values = [value.Title?.Trim()] },
+                new IndexValue { Culture = culture, FieldName = DescriptionFieldName(property.Alias), Values = [value.MetaDescription?.Trim()] },
             ];
         }
     }
